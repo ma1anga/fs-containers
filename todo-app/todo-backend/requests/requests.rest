@@ -1,0 +1,21 @@
+GET http://localhost:3000/todos/6b11f07cae38c30e34d97376
+
+###
+PUT http://localhost:3000/todos/6b11f07cae38c30e34d97376
+Content-Type: application/json
+
+{
+  "text": "New Text ToDo",
+  "done": true
+}
+
+###
+POST http://localhost:3000/todos
+Content-Type: application/json
+
+{
+  "text": "The very new note"
+}
+
+###
+GET http://localhost:3000/statistics
