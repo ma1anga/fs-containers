@@ -6,7 +6,11 @@ COPY . .
 RUN npm ci
 RUN npm test
 
-ENV VITE_BACKEND_URL="http://localhost:3000"
+# Uncomment to run against the locally running backend
+# ENV VITE_BACKEND_URL="http://localhost:3000"
+
+# This is to run this container as part of the full docker-compose.yml
+ENV VITE_BACKEND_URL="http://localhost:8080/api"
 
 RUN npm run build
 
